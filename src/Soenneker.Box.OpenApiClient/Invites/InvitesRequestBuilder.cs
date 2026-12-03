@@ -47,7 +47,7 @@ namespace Soenneker.Box.OpenApiClient.Invites
         {
         }
         /// <summary>
-        /// Invites an existing external user to join an enterprise.The user must already have a Box account and cannot bepart of another enterprise. Once invited, the user receivesan email and is prompted to accept the invitation inthe Box web application.If `is_auto_roll_in_enabled` is set to `true`, the user does not have toaccept the invitation and is added to the enterprise automatically after14 days. Only unmanaged users can be invited this way. An unmanaged useris a free user whose email domain matches one of the enterprise&apos;sdomains. Availability depends on the enterprise&apos;s plan.This method requires the &quot;Manage An Enterprise&quot; scope enabled forthe application, which can be enabled within the developer console.
+        /// Invites an existing external user to join an enterprise.The user must already have a Box account and cannot bepart of another enterprise. Once invited, the user receivesan email and is prompted to accept the invitation inthe Box web application.If `is_auto_roll_in_enabled` is set to `true`, the user does not have toaccept the invitation and is added to the enterprise automatically after14 days. Only unmanaged users can be invited this way. An unmanaged useris a free user whose email domain matches one of the enterprise&apos;sdomains. Availability depends on the enterprise&apos;s plan.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Box.OpenApiClient.Models.Invite"/></returns>
         /// <param name="body">The request body</param>
@@ -76,7 +76,7 @@ namespace Soenneker.Box.OpenApiClient.Invites
             return await RequestAdapter.SendAsync<global::Soenneker.Box.OpenApiClient.Models.Invite>(requestInfo, global::Soenneker.Box.OpenApiClient.Models.Invite.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Invites an existing external user to join an enterprise.The user must already have a Box account and cannot bepart of another enterprise. Once invited, the user receivesan email and is prompted to accept the invitation inthe Box web application.If `is_auto_roll_in_enabled` is set to `true`, the user does not have toaccept the invitation and is added to the enterprise automatically after14 days. Only unmanaged users can be invited this way. An unmanaged useris a free user whose email domain matches one of the enterprise&apos;sdomains. Availability depends on the enterprise&apos;s plan.This method requires the &quot;Manage An Enterprise&quot; scope enabled forthe application, which can be enabled within the developer console.
+        /// Invites an existing external user to join an enterprise.The user must already have a Box account and cannot bepart of another enterprise. Once invited, the user receivesan email and is prompted to accept the invitation inthe Box web application.If `is_auto_roll_in_enabled` is set to `true`, the user does not have toaccept the invitation and is added to the enterprise automatically after14 days. Only unmanaged users can be invited this way. An unmanaged useris a free user whose email domain matches one of the enterprise&apos;sdomains. Availability depends on the enterprise&apos;s plan.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -107,7 +107,7 @@ namespace Soenneker.Box.OpenApiClient.Invites
             return new global::Soenneker.Box.OpenApiClient.Invites.InvitesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Invites an existing external user to join an enterprise.The user must already have a Box account and cannot bepart of another enterprise. Once invited, the user receivesan email and is prompted to accept the invitation inthe Box web application.If `is_auto_roll_in_enabled` is set to `true`, the user does not have toaccept the invitation and is added to the enterprise automatically after14 days. Only unmanaged users can be invited this way. An unmanaged useris a free user whose email domain matches one of the enterprise&apos;sdomains. Availability depends on the enterprise&apos;s plan.This method requires the &quot;Manage An Enterprise&quot; scope enabled forthe application, which can be enabled within the developer console.
+        /// Invites an existing external user to join an enterprise.The user must already have a Box account and cannot bepart of another enterprise. Once invited, the user receivesan email and is prompted to accept the invitation inthe Box web application.If `is_auto_roll_in_enabled` is set to `true`, the user does not have toaccept the invitation and is added to the enterprise automatically after14 days. Only unmanaged users can be invited this way. An unmanaged useris a free user whose email domain matches one of the enterprise&apos;sdomains. Availability depends on the enterprise&apos;s plan.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class InvitesRequestBuilderPostQueryParameters 

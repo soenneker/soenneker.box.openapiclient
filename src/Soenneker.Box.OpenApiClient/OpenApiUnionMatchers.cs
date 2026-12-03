@@ -1184,7 +1184,7 @@ bool? result = true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
 { result &= (fields.ContainsKey("url")); if (result == false) return false; }
-{ result &= (fields.ContainsKey("accessed")); if (result == false) return false; }
+{ result &= (fields.ContainsKey("access")); if (result == false) return false; }
 { result &= (fields.ContainsKey("effective_access")); if (result == false) return false; }
 { result &= (fields.ContainsKey("effective_permission")); if (result == false) return false; }
 { result &= (fields.ContainsKey("is_password_enabled")); if (result == false) return false; }
@@ -2734,7 +2734,7 @@ bool? result = true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
 { result &= (fields.ContainsKey("url")); if (result == false) return false; }
-{ result &= (fields.ContainsKey("accessed")); if (result == false) return false; }
+{ result &= (fields.ContainsKey("access")); if (result == false) return false; }
 { result &= (fields.ContainsKey("effective_access")); if (result == false) return false; }
 { result &= (fields.ContainsKey("effective_permission")); if (result == false) return false; }
 { result &= (fields.ContainsKey("is_password_enabled")); if (result == false) return false; }
@@ -5808,7 +5808,7 @@ bool? result = true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
 { result &= (fields.ContainsKey("url")); if (result == false) return false; }
-{ result &= (fields.ContainsKey("accessed")); if (result == false) return false; }
+{ result &= (fields.ContainsKey("access")); if (result == false) return false; }
 { result &= (fields.ContainsKey("effective_access")); if (result == false) return false; }
 { result &= (fields.ContainsKey("effective_permission")); if (result == false) return false; }
 { result &= (fields.ContainsKey("is_password_enabled")); if (result == false) return false; }
