@@ -25,7 +25,7 @@ namespace Soenneker.Box.OpenApiClient.Folders.Item.Copy
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An optional new name for the copied folder.There are some restrictions to the file name. Names containingnon-printable ASCII characters, forward and backward slashes(`/`, `\`), as well as names with trailing spaces areprohibited.Additionally, the names `.` and `..` arenot allowed either.</summary>
+        /// <summary>An optional new name for the copied folder.There are some restrictions to the folder name. Forward andbackward slashes (`/`, `\`) are automatically sanitized. Forexample, a forward slash is replaced with an underscore (`_`).Names containing non-printable ASCII characters, as well asnames with trailing spaces, are prohibited. Additionally, thenames `.` and `..` are not allowed either.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }

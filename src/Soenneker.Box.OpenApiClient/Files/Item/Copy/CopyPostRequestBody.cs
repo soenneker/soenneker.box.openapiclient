@@ -27,7 +27,7 @@ namespace Soenneker.Box.OpenApiClient.Files.Item.Copy
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>An optional new name for the copied file.There are some restrictions to the file name. Names containingnon-printable ASCII characters, forward and backward slashes(`/`, `\`), and protected names like `.` and `..` areautomatically sanitized by removing the non-allowedcharacters.</summary>
+        /// <summary>An optional new name for the copied file.There are some restrictions to the file name. Names containingnon-printable ASCII characters, forward and backward slashes(`/`, `\`), and protected names like `.` and `..` areautomatically sanitized. For example, a forward slash isreplaced with an underscore (`_`).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Name { get => _explicitNullValueName; set { _explicitNullValueName = value; AdditionalData?.Remove("name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("name"); else _explicitNullProperties?.Remove("name"); } }
