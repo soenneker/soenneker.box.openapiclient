@@ -69,7 +69,7 @@ namespace Soenneker.Box.OpenApiClient.Models
         public string DeclinedRedirectUrl { get => _explicitNullValueDeclinedRedirectUrl; set { _explicitNullValueDeclinedRedirectUrl = value; AdditionalData?.Remove("declined_redirect_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("declined_redirect_url"); else _explicitNullProperties?.Remove("declined_redirect_url"); } }
         private string _explicitNullValueDeclinedRedirectUrl = default!;
 #endif
-        /// <summary>Message to include in sign request email. The field is cleaned through sanitization of specific characters. However, some html tags are allowed. Links included in the message are also converted to hyperlinks in the email. The message may contain the following html tags including `a`, `abbr`, `b`, `blockquote`, `code`, `em`, `i`, `ul`, `li`, `ol`, and `strong`. Be aware that when the text to html ratio is too high, the email may end up in spam filters. Custom styles on these tags are not allowed. If this field is not passed, a default message will be used.</summary>
+        /// <summary>Message to include in the signature request email. Box removes special characters and HTML tags except `a`, `abbr`, `b`, `blockquote`, `code`, `em`, `i`, `ul`, `li`, `ol`, and `strong`. Custom styles on allowed tags are removed. Box converts links in the message to hyperlinks. A high ratio of HTML to text can send the email to spam. If not set, a default message is used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EmailMessage { get => _explicitNullValueEmailMessage; set { _explicitNullValueEmailMessage = value; AdditionalData?.Remove("email_message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email_message"); else _explicitNullProperties?.Remove("email_message"); } }
@@ -79,7 +79,7 @@ namespace Soenneker.Box.OpenApiClient.Models
         public string EmailMessage { get => _explicitNullValueEmailMessage; set { _explicitNullValueEmailMessage = value; AdditionalData?.Remove("email_message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email_message"); else _explicitNullProperties?.Remove("email_message"); } }
         private string _explicitNullValueEmailMessage = default!;
 #endif
-        /// <summary>Subject of sign request email. This is cleaned by sign request. If this field is not passed, a default subject will be used.</summary>
+        /// <summary>Subject of the signature request email. HTML tags are removed, but the text inside them is kept. If not set, a default subject is used.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? EmailSubject { get => _explicitNullValueEmailSubject; set { _explicitNullValueEmailSubject = value; AdditionalData?.Remove("email_subject"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("email_subject"); else _explicitNullProperties?.Remove("email_subject"); } }
