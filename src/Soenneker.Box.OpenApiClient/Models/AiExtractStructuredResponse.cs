@@ -64,7 +64,7 @@ namespace Soenneker.Box.OpenApiClient.Models
         public string CompletionReason { get => _explicitNullValueCompletionReason; set { _explicitNullValueCompletionReason = value; AdditionalData?.Remove("completion_reason"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("completion_reason"); else _explicitNullProperties?.Remove("completion_reason"); } }
         private string _explicitNullValueCompletionReason = default!;
 #endif
-        /// <summary>The confidence score levels and numeric values for each extracted field as a JSON dictionary. This can be empty if no field could be extracted.</summary>
+        /// <summary>The confidence score levels and numeric values for each extracted field as a JSON dictionary. This can be empty if no field could be extracted. Confidence scores are supported only for Gemini models.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Box.OpenApiClient.Models.AiExtractStructuredResponse_confidence_score? ConfidenceScore { get => _explicitNullValueConfidenceScore; set { _explicitNullValueConfidenceScore = value; AdditionalData?.Remove("confidence_score"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("confidence_score"); else _explicitNullProperties?.Remove("confidence_score"); } }

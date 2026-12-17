@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "AE83C4EB9D340C7E2188228703173EA464F099B0E4F20AF4D123E3ECE01D2E1DD440008DAE93BDD92730665064AA73614CE437ADB5D4C86911410208FEDC0638",
+  "descriptionHash": "002BCC20723D8FD15D0A1D0F5BA19C46BBE136D2C443FE0D407997262254A2905B46A21DA4A9FD6ABB7728F20CAD9CA6A89897E9EAE0C607DB2B0B0155F3B494",
   "descriptionLocation": "../../openapi.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "BoxOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Box.OpenApiClient",

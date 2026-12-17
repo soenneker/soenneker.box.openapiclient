@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Box.OpenApiClient.Models
 {
     /// <summary>
-    /// The confidence score levels and numeric values for each extracted field as a JSON dictionary. This can be empty if no field could be extracted.
+    /// The confidence score levels and numeric values for each extracted field as a JSON dictionary. This can be empty if no field could be extracted. Confidence scores are supported only for Gemini models.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AiExtractStructuredResponse_confidence_score : IAdditionalDataHolder, IParsable
